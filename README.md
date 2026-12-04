@@ -1,88 +1,90 @@
-<div align="center">
+# Hi, I'm Sirin! 👋
 
-# Hi, I'm Sirin Grira 👋
+**Software Engineering Student | Data Engineer | AI & NLP Enthusiast**
 
-### Software Engineering student @ ISIMM building **data pipelines, NLP and full-stack apps**
+I'm interested in building data-driven applications, designing data pipelines, and applying AI and natural language processing to real-world problems.
 
-**Full-stack** · **Data engineering** · **NLP** · **RAG**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirin-grira-ab425b413/)
-[![Email](https://img.shields.io/badge/Email-contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grirasirin@gmail.com)
-
-</div>
+My main areas of interest and project work are **Data Engineering**, **AI & NLP**, and **Cloud Engineering**.
 
 ---
 
-## 🧑‍💻 What I do
+## What I Do
 
-- 📰 **Data pipelines:** Bronze/Silver/Gold architectures with Prefect, PostgreSQL and MinIO
-- 🧠 **NLP:** sentiment, emotion and linguistic analysis with spaCy and Hugging Face transformers
-- 🤖 **RAG & LLM apps:** retrieval-based assistants with React/TypeScript and Node/Express
-- 🌐 **Full-stack:** FastAPI, Streamlit, React, Docker
-
----
-
-## 🚀 Featured projects
-
-| | Project | What it is | Stack |
-|---|---|---|---|
-| 🗣️ | [**Political Speeches Analytics Pipeline**](https://github.com/Si-Rin/political-speeches-analytics-pipeline) | Multi-source ingestion, sentiment, emotion and linguistic analysis, Dockerized end to end | Prefect, spaCy, Transformers, PostgreSQL, MinIO |
-| 🧭 | [**Collection UI**](https://github.com/Si-Rin/political-speeches-analytics-pipeline) (same repo) | Submit or crawl sources, track history and pipeline status | FastAPI, Streamlit |
-| 📈 | [**CryptoStream**](https://github.com/Si-Rin/CryptoStream-Pipeline) | Crypto data pipeline: DESCRIBE IN ONE LINE (batch / streaming, dashboard) | YOUR STACK |
-| ☁️ | [**Cloud Deployment**](https://github.com/Si-Rin/AWS-Terraform-Deployment) | Cloud deployment of an application: DESCRIBE IN ONE LINE (provider, infra, CI/CD) | YOUR STACK |
-| 💬 | **Onboarding Chatbot** | RAG assistant answering new-joiner questions | React, TypeScript, Node/Express |
+- **Data Engineering:** Build batch and real-time data pipelines, work with layered data architectures, and orchestrate workflows.
+- **AI & NLP:** Develop text-processing and analysis workflows involving named entity recognition, sentiment analysis, emotion analysis, topic modeling, and linguistic features.
+- **Cloud & DevOps:** Work with AWS infrastructure, Terraform, Docker, and containerized application environments.
+- **Application Development:** Build interfaces and data applications with tools such as Streamlit, React, Angular, and FastAPI.
 
 ---
 
-## 💼 Experience
+## Featured Projects
 
-| Role | Where | When |
-|---|---|---|
-| Intern: political speeches analytics | **ARSII** | Jul – Sep 2026 |
-| Intern: onboarding chatbot with RAG | **Satoripop** | Aug – Sep 2025 |
+### 1. [Political Speeches Analytics Platform](https://github.com/Si-Rin/political-speeches-analytics-pipeline)
 
----
+A data collection and analysis platform for political speeches and statements. It supports the ingestion and preparation of text, audio, and video content, then applies NLP techniques to help researchers explore political discourse.
 
-## 🛠️ Stack
+**Technologies:** Python, FastAPI, Prefect, PostgreSQL, MinIO, Docker, Streamlit, spaCy, Hugging Face Transformers, BERTopic.
 
-**Languages & Web** · Python · TypeScript · JavaScript · React · Node.js · FastAPI · Streamlit
-**Data & NLP** · Prefect · PostgreSQL · MinIO · spaCy · Hugging Face Transformers · RAG
-**Tooling** · Docker · Git · GitHub
+### 2.  [CryptoStream Pipeline](https://github.com/Si-Rin/CryptoStream-Pipeline)
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prefect-024DFD?style=flat-square&logo=prefect&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+A real-time cryptocurrency data pipeline combining multi-broker ingestion, stream processing, layered storage, workflow orchestration, and an analytics dashboard.
+
+**Technologies:** Kafka (KRaft), PySpark Structured Streaming, Delta Lake, MinIO, Prefect, Streamlit, Plotly, Docker Compose.
+
+[View the CryptoStream Pipeline repository](https://github.com/Si-Rin/CryptoStream-Pipeline)
+
+### 3. [AWS Infrastructure Deployment with Terraform](https://github.com/Si-Rin/AWS-Terraform-Deployment)
+
+Terraform-based AWS infrastructure with public and private networking, EC2 instances, load balancing, Auto Scaling, and a managed MySQL database.
+
+**Technologies:** Terraform, AWS (VPC, EC2, Application Load Balancer, Auto Scaling, RDS for MySQL), Docker, Nginx, Angular.
+
 
 ---
 
-## 🎓 Education & community
+## Tech Stack
 
-- **ISIMM** (Monastir, Tunisia): Software Engineering degree (2024 – present), after the preparatory cycle in Computer Science (2022 – 2024)
-- **Community**: Hackathon participant and organizer
-- **Languages**: Arabic (native) · English (advanced) · French (advanced) · German (basic)
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Data Engineering
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge)
+![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### AI & NLP
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![BERTopic](https://img.shields.io/badge/BERTopic-5A4FCF?style=for-the-badge)
+
+### Application Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📬 Let's talk
+## Let's Connect
 
-Open to conversations about **data pipelines, NLP and LLM apps**.
+I'm always interested in learning, collaborating, and working on projects related to data engineering, AI, NLP, and cloud technologies.
 
 <a href="https://www.linkedin.com/in/sirin-grira-ab425b413/" target="_blank">
 <img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" />
-</a>
-&nbsp;
-<a href="https://github.com/Si-Rin" target="_blank">
-<img src="https://img.icons8.com/plasticine/100/000000/github.png" width="50" />
 </a>
 &nbsp;
 <a href="mailto:grirasirin@gmail.com" target="_blank">
