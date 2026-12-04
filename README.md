@@ -1,10 +1,17 @@
-# Hi, I'm Sirin! 👋
+<div align="center">
+
+  # Hi, I'm Sirin! 👋
 
 **Software Engineering Student | Data Engineer | AI & NLP Enthusiast**
 
 I'm interested in building data-driven applications, designing data pipelines, and applying AI and natural language processing to real-world problems.
 
 My main areas of interest and project work are **Data Engineering**, **AI & NLP**, and **Cloud Engineering**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirin-grira-ab425b413/)
+[![Email](https://img.shields.io/badge/Email-contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grirasirin@gmail.com)
+
+</div>
 
 ---
 
