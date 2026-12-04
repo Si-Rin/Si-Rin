@@ -38,8 +38,6 @@ A real-time cryptocurrency data pipeline combining multi-broker ingestion, strea
 
 **Technologies:** Kafka (KRaft), PySpark Structured Streaming, Delta Lake, MinIO, Prefect, Streamlit, Plotly, Docker Compose.
 
-[View the CryptoStream Pipeline repository](https://github.com/Si-Rin/CryptoStream-Pipeline)
-
 ### 3. [AWS Infrastructure Deployment with Terraform](https://github.com/Si-Rin/AWS-Terraform-Deployment)
 
 Terraform-based AWS infrastructure with public and private networking, EC2 instances, load balancing, Auto Scaling, and a managed MySQL database.
